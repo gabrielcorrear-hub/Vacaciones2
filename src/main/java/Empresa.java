@@ -8,7 +8,6 @@ public class Empresa {
         this.nombre = nombre;
         this.listaVehiculos = new ArrayList<>();
     }
-    // AQUÍ YA NO VA LA LLAVE DE CIERRE
 
     public String getNombre() {
         return nombre;
